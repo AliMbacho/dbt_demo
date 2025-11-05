@@ -1,0 +1,7 @@
+dbt_core_demo:
+  outputs:
+    dev:
+      type: duckdb
+      path: './dbt_demo.duckdb'
+      threads: 4
+  target: dev
